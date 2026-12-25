@@ -1229,7 +1229,7 @@
  "Trading analytics": "Торговая аналитика",
  "Collection": "Коллекция",
  "Prime collection": "Коллекция Прайм",
- "Fissures": "Трещины",
+ "Fissures": "Разломы",
  "Resources": "Ресурсы",
  "Planner": "Планировщик",
  "Premium": "Премиум",
