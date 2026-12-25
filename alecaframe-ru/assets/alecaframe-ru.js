@@ -955,7 +955,7 @@
  "Used for crafting:": "Используется для крафта:",
  "User": "Пользователь",
  "Username": "Имя пользователя",
- "Using old data": "Используются старые данные",
+ "Using old data": "Данные устарели",
  "VALLIS": "VALLIS",
  "Vault status": "Статус хранилища",
  "Vaulted": "В хранилище",
