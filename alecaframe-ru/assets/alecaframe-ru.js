@@ -193,7 +193,7 @@
  "Arbiters of Hexis Glyph": "Арбитры Hexis Glyph",
  "Arbitration": "Арбитраж",
  "Arbitration, AlecaFrame": "Арбитраж, AlecaFrame",
- "Arbitrations": "Арбитражи",
+ "Arbitrations": "Арбитраж",
  "Arbucep Barrel": "Арбуцепп Бочка",
  "Arbucep Receiver": "Арбуцеп Приемник",
  "Arbucep Stock": "Арбуцепс Сток",
@@ -239,6 +239,47 @@
  "All Warframes": "Все Варфреймы",
  "With shards": "С осколками",
  "Empty slots": "Пустые слоты",
+ "Empty slot": "Пустой слот",
+ "Relic ownership": "Наличие реликвий",
+ "At least 10 copies": "Хотя бы 10 копий",
+ "No matching overlisted items": "Нет подходящих лишних предметов",
+ "This view shows verified sell quantities above the copies available after crafting reserves. Try another search or review All owned parts.": "Здесь показаны подтверждённые объёмы продажи сверх количества копий, оставшихся после резерва на крафт. Попробуйте изменить поиск или открыть «Все имеющиеся части».",
+ "Clear search & filters": "Сбросить поиск и фильтры",
+ "Favorite items": "Избранные предметы",
+ "Craftable favorites appear in your plan automatically. Favorites are shared across AlecaFrame.": "Избранные чертежи автоматически появляются в вашем плане. Избранное синхронизируется между AlecaFrame.",
+ "Search Warframes, weapons, equipment...": "Поиск варфреймов, оружия, снаряжения…",
+ "All categories": "Все категории",
+ "Pet Resource": "Ресурс питомца",
+ "Pet Parts": "Части питомца",
+ "Throwing": "Метательное",
+ "Dual Pistols": "Парные пистолеты",
+ "Filter orders": "Фильтр заказов",
+ "No matching orders": "Нет подходящих заказов",
+ "Try another search or clear your filters.": "Попробуйте другой поиск или сбросьте фильтры.",
+ "Reset search & filters": "Сбросить поиск и фильтры",
+ "Totals in selected range": "Итого за выбранный период",
+ "Total trades": "Всего сделок",
+ "Choose a graph": "Выберите график",
+ "Recorded days in selected range": "Записанных дней за выбранный период",
+ "recorded days": "записанных дней",
+ "Hover for a summary, click for activity details. Dates use UTC.": "Наведите для сводки, нажмите для подробностей об активности. Даты указаны в UTC.",
+ "M T W T F S S": "П В С Ч П С В",
+ "Show more resources": "Показать больше ресурсов",
+ "Recorded": "Записано",
+ "No record": "Нет записей",
+ "Ability damage": "Урон способностей",
+ "Ability damage, Radiation": "Урон способностей, Радиация",
+ "Ability damage, Corrosive": "Урон способностей, Коррозия",
+ "Ability damage, Electricity": "Урон способностей, Электричество",
+ "Ability damage, Toxin": "Урон способностей, Токсин",
+ "Ability damage, Heat": "Урон способностей, Огонь",
+ "Ability damage, Cold": "Урон способностей, Холод",
+ "Ability damage, Viral": "Урон способностей, Вирус",
+ "Ability damage, Magnetic": "Урон способностей, Магнитный",
+ "Analyzing relics": "Анализ реликвий",
+ "Analyzing relics...": "Анализ реликвий…",
+ "Loading relics": "Загрузка реликвий",
+ "Loading relic": "Загрузка реликвий",
  "Fully slotted": "Все слоты заняты",
  "Search Warframes, colors, or effects...": "Поиск Варфреймов, цветов или эффектов…",
  "Ability duration": "Длительность способностей",
@@ -1483,7 +1524,7 @@
  "Fla.": "Пла.",
  "Flame Blade": "Пламенный клинок",
  "Flareeyes Glyph": "Глиф пылающих глаз",
- "Flawless": "Безупречная",
+ "Flawless": "Бесподобная",
  "Flaying Home": "Сдирающий дом",
  "Flux Helmet Conversion": "Преобразование флюсового шлема",
  "Focus Energy": "Фокусировка энергии",
@@ -1778,6 +1819,7 @@
  "Help and feedback": "Помощь и обратная связь",
  "Help/About": "Помощь",
  "Help/Wiki": "Помощь/Вики",
+ "Wiki": "Вики",
  "Hemlock Helmet Conversion": "Преобразование шлема болиголова",
  "Henru Syandana": "Генри Сандана",
  "Hespar Blade": "Хеспар Клинок",
@@ -1786,7 +1828,7 @@
  "Hey, If you like what you are seeing and would like to support the developement of this app, feel free to join our Discord server.": "Привет! Если вам нравится то, что вы видите, и вы хотите поддержать развитие приложения, присоединяйтесь к нашему Discord-серверу.",
  "Hi there!": "Привет!",
  "Hi! I want to": "Привет! Я хочу",
- "Hidden": "Скрытый",
+ "Hidden": "Скрытые",
  "Hidden Factory": "Скрытая фабрика",
  "Hide Founders Program items (Excalibur Prime, Skana Prime and Lato Prime)": "Скрыть предметы программы основателей (Экскалибур Прайм, Скана Прайм и Лато Прайм)",
  "Hide completed branches": "Скрыть завершенные ветки",
@@ -2257,7 +2299,7 @@
  "List on Riven.Market:": "Выставить на Riven.Market:",
  "List on WFMarket:": "Выставить на WFMarket:",
  "List with maximum-rank stats": "Список со статистикой максимального ранга",
- "Listed": "Listed",
+ "Listed": "Выставлен",
  "Listing created!": "Лот создан!",
  "Listing edited!": "Лот изменён!",
  "Listing not found": "Лот не найден",
@@ -2445,7 +2487,7 @@
  "Mastered": "Прокачано",
  "Mastery": "Мастерство",
  "Mastery Sigil": "Сигил мастерства",
- "Mastery helper": "Мастерство+",
+ "Mastery helper": "Помощник мастерства",
  "Match the Menu Scale setting in Warframe": "Сопоставьте настройку масштаба меню в Warframe",
  "Matching listings": "Соответствующие списки",
  "Material": "Материал",
@@ -2473,7 +2515,7 @@
  "Mech Head Sentinel Mask": "Маска часового с головой меха",
  "Med-Tower": "Мед-Тауэр",
  "Melee": "Ближний бой",
- "Melee Arcane": "Тайная магия ближнего боя",
+ "Melee Arcane": "Мистификатор ближнего боя",
  "Melee Attack Speed": "Скорость атаки в ближнем бою",
  "Melee Critical Damage": "Критический урон в ближнем бою",
  "Melee Shadow's Trinity": "Троица Теней ближнего боя",
@@ -2587,7 +2629,9 @@
  "Mobile Defense": "Мобильная оборона",
  "Mod": "Мод",
  "Mod Fuser": "Мод Фьюзер",
- "Mod Planner": "План модов",
+ "Conclave": "Конклав",
+ "Mistral": "Мистраль",
+ "Mod Planner": "Помощник по модам",
  "Mod browser": "Браузер модов",
  "Mod leveled up": "Мод прокачан",
  "Mod type": "Тип мода",
@@ -2790,7 +2834,7 @@
  "Nistlebrush Gene-Masking Kit": "Набор для маскировки генов Nistlebrush",
  "Nistlebrush Pattern": "Узор из нистлбраша",
  "No": "Нет",
- "No Stance Mod Installed": "Мод Stance не установлен",
+ "No Stance Mod Installed": "Мод стойки не установлен",
  "No WFMarket contracts were found with those filters": "С такими фильтрами контракты WFMarket не найдены",
  "No WFMarket orders were found with those filters": "С такими фильтрами заказы WFMarket не найдены",
  "No ads": "Нет рекламы",
@@ -2836,7 +2880,8 @@
  "No spam or advertising in squad titles or chat messages": "Никакого спама и рекламы в названиях отрядов и сообщениях чата",
  "No squads found": "Отряды не найдены",
  "No targets": "Нет целей",
- "No veiled rivens here": "Здесь нет завуалированных разломов",
+ "No veiled rivens here": "Здесь нет скрытых модов",
+ "Try another category or search. Your stash updates as you play Warframe.": "Попробуйте другую категорию или воспользуйтесь поиском. Содержимое хранилища обновляется по мере игры в Warframe.",
  "No weapon selected": "Оружие не выбрано",
  "Noctua": "Ноктуа",
  "Noctua Swarm": "Рой Ноктуа",
@@ -3121,7 +3166,7 @@
  "Overlays": "Оверлеи",
  "Overview": "Обзор",
  "Owned": "В наличии",
- "Owned copies": "Собственные копии",
+ "Owned copies": "Ваши копии",
  "Oxylus Prime Skin": "Скин Оксилуса Прайм",
  "Oxylus Skin": "Кожа Оксилуса",
  "PANTHERA PRIME BARREL": "СТВОЛ ПАНТЕРА ПРАЙМ",
@@ -3153,7 +3198,7 @@
  "Paris Day of the Dead Skin": "Парижский день мертвой кожи",
  "Paris Incarnon Genesis": "Париж Инкарнон Генезис",
  "Part or relic name": "Название детали или реликвии",
- "Part type": "Тип детали",
+ "Part type": "Версия детали",
  "Parting Edge": "Разделяющий край",
  "Partners": "Партнеры",
  "Pass Key": "Ключ доступа",
@@ -3294,6 +3339,7 @@
  "Primary Shadow's Trinity": "Троица Первичной Тени",
  "Primary Weapon hits apply a random Status Effect": "Удары основным оружием накладывают случайный эффект статуса.",
  "Prime": "Прайм",
+ "Non-prime": "Обычная",
  "Prime Blueprint": "Главный чертеж",
  "Prime Glyph Pack": "Основной набор глифов",
  "Prime Resurgence": "Возрождение Прайм",
@@ -3655,7 +3701,7 @@
  "Riven overlay disabled, closing...": "Оверлей модов Разлома отключён, закрываю...",
  "Riven sniper": "Подбор модов Разлома",
  "Riven.Market": "Riven.Market",
- "Rivens": "Моды Разломов",
+ "Rivens": "Моды Разлома",
  "Rivet": "Заклепка",
  "RixtyMOL Aklato": "РикстиМОЛ Аклато",
  "Roller Specter": "Роликовый Призрак",
@@ -4475,7 +4521,7 @@
  "Unlocks access to your Clan's Dojo": "Открывает доступ к Додзё вашего клана.",
  "Unmastered": "Не прокачано",
  "Unrevealed": "Не раскрыто",
- "Unvaulted": "Распаковано",
+ "Unvaulted": "Вне хранилища",
  "Unveiled rivens": "Открытые моды Разлома",
  "Unveiled stash": "Открытые моды Разлома",
  "Up next": "Далее",
@@ -4483,7 +4529,7 @@
  "Update 12 Mega Bundle": "Мега-пакет обновления 12",
  "Update analysis": "Обновить анализ",
  "Updated data is available": "Доступны обновлённые данные",
- "Upgrade currency not supported": "Валюта обновления не поддерживается",
+ "Upgrade currency not supported": "Улучшение за эту валюту не поддерживается",
  "Upper Limb": "Верхняя конечность",
  "Upsurge": "Подъем",
  "Uriel Asmodion Helmet": "Шлем Уриэля Асмодиона",
@@ -4957,7 +5003,7 @@
  "Your trading": "Ваша торговля",
  "Your unveiled rivens could not be loaded.": "Ваши открытые ривены не удалось загрузить.",
  "Your upgrade plan": "Ваш план обновления",
- "Your veiled rivens could not be loaded.": "Ваши завуалированные разломы не удалось загрузить.",
+ "Your veiled rivens could not be loaded.": "Ваши скрытые моды не удалось загрузить.",
  "Your warframe account needs to be detected at least once to use this feature.": "Чтобы использовать эту функцию, аккаунт Warframe должен быть обнаружен хотя бы раз.",
  "Zariman Hood": "Зариман Худ",
  "Zariman Leggings": "Зариманские поножи",
@@ -5169,7 +5215,6 @@
   "Bulk Actions": "Массовые действия",
  "Eris Mortem": "Гибель Эриды",
  "Tuvul Commons": "Палаты Тувула",
- "Coral": "Коралл",
  "Everview Arc": "Панорамная арка",
  "Halako Perimeter": "Периметр Халако",
  "Oro Works": "Мастерские Оро",
@@ -5191,7 +5236,7 @@
  "Progress to next rank": "Прогресс до следующего ранга",
  "Search items": "Поиск предметов",
  "No item selected": "Предмет не выбран",
- "Find the item or select Buy/Sell in your Inventory": "Найдите предмет или выберите «Купить/Продать» в Инвентаре",
+ "Find the item or select Buy/Sell in your Inventory": "Найдите предмет или выберите «Купить» или «Продать» в инвентаре",
  "Search resources by name": "Поиск ресурсов по названию",
  "All resources": "Все ресурсы",
  "All relics": "Все",
@@ -5199,7 +5244,7 @@
  "All unlocks": "Все разблокированные",
  "Favorites": "Избранное",
  "Not needed": "Не нужно",
- "Not listed": "Не выставлено",
+ "Not listed": "Не выставлен",
  "Filter all parts": "Фильтр всех деталей",
  "Selling": "Продажа",
  "Resulting item": "Получаемый предмет",
@@ -5252,6 +5297,7 @@
  "Ability Efficiency": "Эффективность способностей",
  "Ability Range": "Дальность способностей",
  "Casting Speed": "Скорость применения",
+ "Casting Speed, shard": "к скорости применения",
  "Melee Critical Chance": "Шанс крита в ближнем бою",
  "Primary Weapon Status Chance": "Шанс статуса основного оружия",
  "Secondary Weapon Critical Chance": "Шанс крита вторичного оружия",
@@ -5280,7 +5326,6 @@
  "Close AlecaFrame?": "Закрыть AlecaFrame?",
  "The relic reward overlay won't appear while Alecaframe is closed": "Оверлей наград из реликвий не будет появляться, пока AlecaFrame закрыт",
  "Only for Alecaframe": "Только для AlecaFrame",
- "Basalt": "Базальт",
  "Perita": "Перита",
  "Fornax": "Форнакс",
  "Caustic Induction": "Едкая Индукция",
@@ -5317,6 +5362,54 @@
  "Redline Barrage": "Шквал Красной Черты",
  "Undying Rampage": "Неугасающая Ярость",
  "Blazing Glory": "Сияние Славы",
+ // T38: план модов — категории оборудования в фильтре и на карточках.
+ "Secondary Mod": "Мод вторичного оружия",
+ "Shotgun Mod": "Мод дробовика",
+ "Melee Mod": "Мод ближнего боя",
+ "Arch-Gun Mod": "Мод тяжёлого оружия",
+ "Arch-Melee Mod": "Мод тяжёлого оружия ближнего боя",
+ "Archwing Mod": "Мод арчвинга",
+ "Companion Mod": "Мод компаньона",
+ "K-Drive Mod": "Мод К-драйва",
+ "Mod Set Mod": "Мод из набора",
+ "Necramech Mod": "Мод некрамеха",
+ "Parazon Mod": "Мод паразона",
+ "Peculiar Mod": "Особый мод",
+ "Plexus Mod": "Мод плексуса",
+ "Posture Mod": "Мод поведения",
+ "Railjack Mod": "Мод Рэйлджека",
+ "Stance Mod": "Мод стойки",
+ "Tektolyst Artifact Mod": "Мод артефакта Тектолиста",
+ "Transmutation Mod": "Мод трансмутации",
+ "Collection tracking": "Отслеживание коллекции",
+ "Arch-Gun": "Тяжёлое оружие",
+ "Arch-Melee": "Тяжёлое оружие ближнего боя",
+ "Mod Set": "Набор модов",
+ "Transmutation": "Трансмутация",
+ "Tektolyst Artifact": "Артефакт Тектолиста",
+ "Stance": "Стойка",
+ "Unknown": "Неизвестно",
+ // T37: фильтры инвентаря, карточки модов, склад мистификаторов, панель рынка.
+ "Filter mods": "Фильтр модов",
+ "Ownership": "Наличие",
+ "Ranked up": "Прокачанные",
+ "Unranked": "Непрокачанные",
+ "Market order": "Лот на рынке",
+ "Unlisted": "Не выставлен",
+ "Equipped": "Установлено",
+ "Not equipped": "Не установлено",
+ "Common": "Обычный",
+ "Uncommon": "Необычный",
+ "Rare": "Редкий",
+ "Legendary": "Легендарный",
+ "Warframe Arcane": "Мистификатор варфрейма",
+ "Primary Arcane": "Мистификатор основного оружия",
+ "Secondary Arcane": "Мистификатор вторичного оружия",
+ "Amp Arcane": "Мистификатор усилителя",
+ "All Arcanes": "Все мистификаторы",
+ "Still collecting": "Ещё собираются",
+ "Ready to max": "Готовы к прокачке",
+ "Listing not found on warframe.market.": "Лот не найден на warframe.market.",
 };
 
   function ruPlural(count, forms) {
@@ -5341,7 +5434,18 @@
 
   const ruMonths = { Jan: "янв.", Feb: "февр.", Mar: "мар.", Apr: "апр.", May: "мая", Jun: "июн.", Jul: "июл.", Aug: "авг.", Sep: "сент.", Oct: "окт.", Nov: "нояб.", Dec: "дек." };
   const ruWeekdays = { Mon: "Пн", Tue: "Вт", Wed: "Ср", Thu: "Чт", Fri: "Пт", Sat: "Сб", Sun: "Вс" };
-  const ruPlanets = { Mercury: "Меркурий", Venus: "Венера", Earth: "Земля", Mars: "Марс", Deimos: "Деймос", Ceres: "Церера", Europa: "Европа", Jupiter: "Юпитер", Saturn: "Сатурн", Uranus: "Уран", Neptune: "Нептун", Pluto: "Плутон", Eris: "Эрида", Sedna: "Седна", Phobos: "Фобос", Lua: "Луа", Void: "Бездна", Fornax: "Форнакс", Perita: "Перита", Basalt: "Базальт", Zariman: "Зариман", "Kuva Fort.": "Крепость Кувы", "Kuva Fortress": "Крепость Кувы" };
+  const ruPlanets = { Mercury: "Меркурий", Venus: "Венера", Earth: "Земля", Mars: "Марс", Deimos: "Деймос", Ceres: "Церера", Europa: "Европа", Jupiter: "Юпитер", Saturn: "Сатурн", Uranus: "Уран", Neptune: "Нептун", Pluto: "Плутон", Eris: "Эрида", Sedna: "Седна", Phobos: "Фобос", Lua: "Луа", Void: "Бездна", Fornax: "Форнакс", Perita: "Перита", Basalt: "Basalt", Zariman: "Зариман", "Kuva Fort.": "Крепость Кувы", "Kuva Fortress": "Крепость Кувы" };
+  // Узлы Рэйлджека в игре лежат не на планете, а в её Проксиме: «Плутон/Поле Фентона (Стычка)» → «Проксима Плутона/Поле Фентона (Стычка)».
+  const railjackProximaByPlanet = { earth: "Проксима Земли", venus: "Проксима Венеры", saturn: "Проксима Сатурна", neptune: "Проксима Нептуна", pluto: "Проксима Плутона", uranus: "Проксима Урана", veil: "Проксима Вуали" };
+  const railjackMissionTypes = /^(?:skirmish|volatile|orphix|стычка|налёт|налет|орфикс)$/i;
+  function translateSourcePlace(place, mission) {
+    const trimmed = String(place).trim();
+    if (railjackMissionTypes.test(String(mission).trim())) {
+      const proxima = railjackProximaByPlanet[trimmed.toLowerCase().replace(/\s+proxima$/i, "")];
+      if (proxima) return proxima;
+    }
+    return translateString(trimmed);
+  }
   function translateClockTime(value) {
     const match = String(value).trim().match(/^(\d{1,2}):(\d{2})(?:\s*(AM|PM))?$/i);
     if (!match) return value;
@@ -5403,9 +5507,9 @@
     [/^([\d.,]+) credits? to max$/i, (_, n) => `До макс. ранга: ${n} кредитов`],
     [/^Your upgrade plan (\d+)$/i, (_, n) => `План улучшений: ${n}`],
     [/^(\d+) ready to upgrade$/i, (_, n) => `Готово к улучшению: ${n}`],
-    [/^(.+?) Mod, (Common|Uncommon|Rare|Legendary|Peculiar|Riven|Galvanized|Primed|Archon|Amalgam|Set|Exilus|Augment|Stance|Aura)$/i, (_, type, rarity) => {
-      const types = { Warframe: "варфрейма", Shotgun: "дробовика", Rifle: "винтовки", Pistol: "пистолета", Melee: "ближнего боя", Companion: "компаньона", Sentinel: "стража", Archwing: "арчвинга", Necramech: "некрамеха", Primary: "основного оружия", Secondary: "вторичного оружия", Parazon: "паразона", "K-Drive": "К-Драйва", Kitgun: "китгана", Zaw: "Зо" };
-      const rar = { Common: "обычный", Uncommon: "необычный", Rare: "редкий", Legendary: "легендарный", Peculiar: "особый", Riven: "Разлома", Galvanized: "гальванизированный", Primed: "Прайм", Archon: "Архонт", Amalgam: "Амальгама", Set: "комплект", Exilus: "Экзилус", Augment: "аугмент", Stance: "стойка", Aura: "аура" };
+    [/^(.+?) Mod, (Common|Uncommon|Rare|Legendary|Peculiar|Riven|Galvanized|Primed|Archon|Amalgam|Set|Exilus|Augment|Stance|Aura|Unknown)$/i, (_, type, rarity) => {
+      const types = { Warframe: "варфрейма", Shotgun: "дробовика", Rifle: "винтовки", Pistol: "пистолета", Melee: "ближнего боя", Companion: "компаньона", Sentinel: "стража", Archwing: "арчвинга", "Arch-Gun": "тяжёлого оружия", "Arch-Melee": "тяжёлого оружия ближнего боя", Necramech: "некрамеха", Primary: "основного оружия", Secondary: "вторичного оружия", Parazon: "паразона", "K-Drive": "К-драйва", Kitgun: "китгана", Zaw: "Зо", Plexus: "плексуса", Posture: "поведения", Stance: "стойки", Aura: "ауры", Railjack: "Рэйлджека", "Mod Set": "из набора", "Tektolyst Artifact": "артефакта Тектолиста", Transmutation: "трансмутации" };
+      const rar = { Common: "обычный", Uncommon: "необычный", Rare: "редкий", Legendary: "легендарный", Peculiar: "особый", Riven: "Разлома", Galvanized: "гальванизированный", Primed: "Прайм", Archon: "Архонт", Amalgam: "Амальгама", Set: "комплект", Exilus: "Экзилус", Augment: "аугмент", Stance: "стойка", Aura: "аура", Unknown: "неизвестный" };
       const t = types[type] || type;
       const r = rar[rarity] || rarity.toLowerCase();
       return rarity.toLowerCase() === "riven" ? `Мод Разлома: ${t}` : `Мод ${t}, ${r}`;
@@ -5435,19 +5539,29 @@
     [/^Dark Sector (.+)$/i, (_, mission) => `Тёмный сектор: ${translateString(mission)}`],
     [/^(\d+), Current$/i, (_, grade) => `${grade}, Текущий`],
     [/^MR (\d+)$/i, (_, rank) => `Ранг мастерства ${rank}`],
-    [/^(.+?)\/(.+?) \((.+?)\),? Rotation ([A-Za-z0-9]+)$/i, (_, place, node, mission, rotation) => `${translateString(place.trim())}/${translateString(node.trim())} (${translateString(mission.trim())}), Ротация ${rotation.toUpperCase()}`],
-    [/^(.+?)\/(.+?) \((.+?)\)$/i, (_, place, node, mission) => `${translateString(place.trim())}/${translateString(node.trim())} (${translateString(mission.trim())})`],
+    // T37: «Duviri/Endless: Tier 9 (Normal)» — до общего правила для «Место/Узел (Тип миссии)».
+    [/^Tier (\d+)$/i, (_, tier) => `Уровень ${tier}`],
+    [/^(?:Duviri\/)?Endless: Tier (\d+)(?:\s*\((.+)\))?$/i, (_, tier, note) => {
+      const noteRu = note ? translateString(note.trim()) : "";
+      return `Дувири/Бесконечность: Уровень ${tier}${note ? ` (${noteRu !== note.trim() ? noteRu : note.trim()})` : ""}`;
+    }],
+    [/^(.+?)\/(.+?) \((.+?)\),? Rotation ([A-Za-z0-9]+)$/i, (_, place, node, mission, rotation) => `${translateSourcePlace(place, mission)}/${translateString(node.trim())} (${translateString(mission.trim())}), Ротация ${rotation.toUpperCase()}`],
+    [/^(.+?)\/(.+?) \((.+?)\)$/i, (_, place, node, mission) => `${translateSourcePlace(place, mission)}/${translateString(node.trim())} (${translateString(mission.trim())})`],
     [/^(\d[\d.,]*[KkMm]?) \/ (\d[\d.,]*[KkMm]?) owned$/i, (_, have, total) => `В наличии: ${have} / ${total}`],
     [/^(.+) Eris Mortem$/i, (_, node) => `${translateString(node.trim())}: Гибель Эриды`],
     [/^(Sorrow|Fear|Joy|Anger|Envy), next (.+)$/i, (_, first, next) => `${translateString(first)}, затем ${translateString(next)}`],
     [/^Today,? ([A-Z][a-z]{2}) (\d{1,2})$/i, (_, month, day) => `Сегодня, ${day} ${ruMonths[month] || month}`],
     [/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun),? ([A-Z][a-z]{2}) (\d{1,2})$/i, (_, weekday, month, day) => `${ruWeekdays[weekday]} ${day} ${ruMonths[month] || month}`],
+    [/^([A-Z][a-z]{2}) (\d{1,2}), (\d{4})$/i, (_, month, day, year) => ruMonths[month] ? `${day} ${ruMonths[month]} ${year}` : null],
     [/^([A-Z][a-z]{2}) (\d{1,2})$/i, (_, month, day) => ruMonths[month] ? `${day} ${ruMonths[month]}` : null],
+    [/^(.+) recorded days? in range · Last record: (.+)$/i, (_, days, last) => `Записано дней в диапазоне: ${days} · Последняя запись: ${translateString(last.trim())}`],
+    [/^Conclave,\s*(.+)$/i, (_, node) => `Конклав, ${translateString(node.trim())}`],
     [/^(.+?), (Mercury|Venus|Earth|Mars|Deimos|Ceres|Europa|Jupiter|Saturn|Uranus|Neptune|Pluto|Eris|Sedna|Phobos|Lua|Void|Fornax|Perita|Basalt|Zariman|Kuva Fortress|Kuva Fort\.)$/i, (_, node, planet) => {
       const planetRu = ruPlanets[planet] || ruPlanets[planet[0].toUpperCase() + planet.slice(1).toLowerCase()];
       const nodeName = node.trim();
-      // Узел «Survival» на Форнаксе не переводим: иначе выходит «Выживание, Форнакс» после типа миссии «Выживание».
-      const nodeRu = nodeName === "Survival" ? nodeName : translateString(nodeName);
+      // «Survival» на Форнаксе — узел с тем же смыслом, что и тип миссии «Выживание»: не дублируем.
+      if (nodeName === "Survival" && planet.toLowerCase() === "fornax") return planetRu || null;
+      const nodeRu = translateString(nodeName);
       return planetRu ? `${nodeRu}, ${planetRu}` : null;
     }],
     [/^([+-])\s*([A-Za-z][A-Za-z ]+)$/i, (_, sign, trait) => {
@@ -5463,7 +5577,7 @@
     [/^Guest by (.+)$/i, "Гость: $1"],
     [/^Create a (.+) squad$/i, "Создать отряд: $1"],
     [/^(\d+) results? shown\.?$/i, "Показано результатов: $1."],
-    [/^(\d+) copies$/i, "Копий: $1"],
+    [/^(\d+) cop(?:y|ies)$/i, "Копий: $1"],
     [/^(\d+)x (Intact|Exceptional|Flawless|Radiant):$/i, (_, count, tier) => {
       const quality = translations[tier[0].toUpperCase() + tier.slice(1).toLowerCase()];
       return quality ? `${count} × ${quality}:` : null;
@@ -5484,6 +5598,23 @@
     [/^(\d+) \/ (\d+) installed$/i, (_, have, total) => `${have} / ${total} установлено`],
     [/^(\d+) installed$/i, (_, have) => `${have} установлено`],
     [/^(\d+) Tauforged$/i, (_, count) => `${count} ${ruPlural(count, ["таукованый", "таукованых", "таукованых"])}`],
+    // T43: загрузка/анализ реликвий, осколки, избранное, аналитика, пустые состояния.
+    [/^Loading relics?\s*(\d+)\s*\/\s*(\d+)\.{0,3}$/i, (_, done, total) => `Загрузка реликвий: ${done} / ${total}…`],
+    [/^([+-]\d+(?:\.\d+)?%)\s+Casting Speed$/i, (_, pct) => `${pct} к скорости применения`],
+    [/^(\d[\d,]*)\s+recipes?(?:,\s*(\d+)\s+crafting favorites? in your plan)?$/i, (_, total, fav) => `${total} рецептов${fav !== undefined ? `, избранных для крафта в плане: ${fav}` : ""}`],
+    [/^(\d[\d,]*)\s+recorded days$/i, (_, days) => `${days} записанных дней`],
+    [/^(\d+)\s+recorded$/i, (_, n) => `${n} ${ruPlural(n, ["запись", "записи", "записей"])}`],
+    [/^([A-Za-z]+ \d{4})\s*\/\s*(\d+)\s+recorded$/i, (_, month, n) => `${translateString(month) || month} / ${n} ${ruPlural(n, ["запись", "записи", "записей"])}`],
+    [/^([+-]\d+(?:\.\d+)?%)\s+(Ability Strength|Ability Duration|Ability Range|Ability Efficiency)$/i, (_, pct, stat) => {
+      const map = { "ability strength": "к силе способностей", "ability duration": "к длительности способностей", "ability range": "к дальности способностей", "ability efficiency": "к эффективности способностей" };
+      return `${pct} ${map[stat.toLowerCase()]}`;
+    }],
+    [/^([+-]\d+(?:\.\d+)?%)\s+(.+?)\s+per enemy with\s+(?:.+?\s)?([A-Za-z\u0400-\u04FF]+)\s+killed\s*\(Max\s*(\d+(?:\.\d+)?%)\)$/i, (_, pct, stat, elem, max) => {
+      const raw = stat.trim();
+      const statRu = raw.toLowerCase() === "secondary critical chance" ? "к крит. шансу вторичного оружия" : (translateString(raw) || raw).toLowerCase();
+      const elemRu = translateString(elem.trim()) || elem.trim();
+      return `${pct} ${statRu} за каждого врага, убитого стихией «${elemRu}» (макс. ${max})`;
+    }],
     [/^(\d+)x (.+)$/i, (_, count, effect) => {
       const key = effect.trim();
       const translated = translations[key] || translations[key[0].toUpperCase() + key.slice(1)] || getDisplayOnlyItemTranslation(key);
@@ -5525,6 +5656,18 @@
     [/^,?\s*([A-Z][a-z]{2}) (\d{1,2}), (\d{4}), (\d{1,2}:\d{2})\s*(AM|PM)$/i, (_, month, day, year, time, ampm) => ruMonths[month] ? `${day} ${ruMonths[month]} ${year}, ${translateClockTime(`${time} ${ampm}`)}` : null],
     [/^(.+?), ([A-Z][a-z]{2}) (\d{1,2}), (\d{4}), (\d{1,2}:\d{2})\s*(AM|PM)$/i, (_, mission, month, day, year, time, ampm) => ruMonths[month] ? `${translateString(mission.trim())}, ${day} ${ruMonths[month]} ${year}, ${translateClockTime(`${time} ${ampm}`)}` : null],
     [/^([A-Z][a-z]{2}) (\d{1,2}), (\d{1,2}:\d{2})\s*(AM|PM)$/i, (_, month, day, time, ampm) => ruMonths[month] ? `${day} ${ruMonths[month]}, ${translateClockTime(`${time} ${ampm}`)}` : null],
+    // T37: фильтры инвентаря, склад мистификаторов, панель рынка, источники добычи.
+    [/^Filter (mods|arcanes|relics|resources|items|blueprints)$/i, (_, what) => `Фильтр: ${({ mods: "моды", arcanes: "мистификаторы", relics: "реликвии", resources: "ресурсы", items: "предметы", blueprints: "чертежи" })[what.toLowerCase()]}`],
+    [/^Listing not found on (?:warframe\.market|WFMarket)\.?$/i, () => "Лот не найден на warframe.market"],
+    [/^(\d+) \/ (\d+) copies$/i, (_, have, total) => `${have} / ${total} копий`],
+    [/^(\d+) copies? remaining$/i, (_, n) => `Осталось копий: ${n}`],
+    [/^(\d+) \/ (\d+) maxed$/i, (_, done, total) => `${done} / ${total} прокачано`],
+    [/^(\d+) ready to max$/i, (_, n) => `${n} ${ruPlural(n, ["готов к прокачке", "готовы к прокачке", "готовы к прокачке"])}`],
+    [/^(Eidolon (?:Teralyst|Gantulyst|Hydrolyst)) \((.+)\)$/i, (_, boss, mission) => {
+      const bossRu = translateString(boss);
+      const missionRu = translateString(mission.trim());
+      return bossRu !== boss ? `${bossRu} (${(missionRu !== mission.trim() ? missionRu : mission.trim()).toLowerCase()})` : null;
+    }],
   ];
   const compoundPartTranslations = {
     "Prime Head": "Молот",
@@ -5785,7 +5928,7 @@
     "Search missions, enemies or relics": "Искать миссии, врагов или реликвии",
     "Find a source": "Найти источник",
     "No copies owned": "Экземпляров нет",
-    "Primary Mod": "Мод для основного оружия",
+    "Primary Mod": "Мод основного оружия",
     "Posted": "Выставлено",
     "Enemies": "Враги",
     "Enemy": "Враг",
@@ -17193,6 +17336,39 @@
     }
   }
 
+  // T37: строки эффектов мистификаторов: «+300% Damage for 18s on Secondary Weapon», «+1 Arcane Revive».
+  function translateArcaneEffectText(core) {
+    const period = core.endsWith(".") ? "." : "";
+    const body = period ? core.slice(0, -1).trimEnd() : core;
+    const revive = body.match(/^\+(\d+)\s+Arcane Revives?$/i);
+    if (revive) {
+      const count = Number(revive[1]);
+      return `+${count} ${ruPlural(count, ["Мистическое Воскрешение", "Мистических Воскрешения", "Мистических Воскрешений"])}${period}`;
+    }
+    const weaponSuffix = body.match(/^(.+?)\s+for\s+([\d.,]+)\s*s\s+on\s+(Secondary|Primary|Melee)\s+Weapon$/i);
+    const suffix = weaponSuffix || body.match(/^(.+?)\s+for\s+([\d.,]+)\s*s$/i);
+    if (!suffix) return null;
+    const bonus = translateArcaneBonusText(suffix[1]);
+    if (!bonus) return null;
+    const weapon = weaponSuffix
+      ? { secondary: "вторичного оружия", primary: "основного оружия", melee: "оружия ближнего боя" }[weaponSuffix[3].toLowerCase()]
+      : "";
+    return `${bonus} в течение ${suffix[2]} с${weapon ? ` для ${weapon}` : ""}${period}`;
+  }
+
+  function translateArcaneBonusText(text) {
+    const value = text.trim();
+    // Приложение может прислать уже подставленное русское «Урон» вместе с английским хвостом.
+    const damage = value.match(/^([+-]?[\d.,]+%?)\s+(?:Damage|Урон[а-я]*)$/i);
+    if (damage) return `${damage[1]} урона`;
+    const critChance = value.match(/^([+-]?[\d.,]+%?)\s+Critical Chance$/i);
+    if (critChance) return `${critChance[1]} к шансу крит. урона`;
+    const critDamage = value.match(/^([+-]?[\d.,]+%?)\s+Critical Damage$/i);
+    if (critDamage) return `${critDamage[1]} крит. урона`;
+    const translated = translateString(value);
+    return translated !== value ? translated : null;
+  }
+
   function translateString(value) {
     if (!value || !/[A-Za-z]/.test(value)) return value;
     const leading = value.match(/^\s*/)?.[0] ?? "";
@@ -17201,12 +17377,23 @@
     if (!core || translatedValues.has(core)) return value;
     let translated = getDisplayOnlyItemTranslation(core) || translations[core] || translationsByLowerCase[core.toLowerCase()];
     if (!translated) translated = getDescriptionTranslation(core);
+    // T37: «On Weak Point Hit:» — заголовок со двоеточием; переводим основу, двоеточие сохраняем.
+    if (!translated && /:$/.test(core)) {
+      const colonBase = core.slice(0, -1).trimEnd();
+      const colonTranslation = translations[colonBase] || translationsByLowerCase[colonBase.toLowerCase()] || getDisplayOnlyItemTranslation(colonBase);
+      if (colonTranslation) translated = colonTranslation + core.slice(colonBase.length);
+    }
     if (!translated) {
       const normalizedCore = core.replace(/[\u00a0\u2007\u2009\u202f]/g, " ");
       if (normalizedCore !== core) {
         const normalizedTranslation = translateString(normalizedCore);
         if (normalizedTranslation !== normalizedCore) translated = normalizedTranslation;
       }
+    }
+    if (!translated) {
+      // T37: эффекты мистификаторов: «+300% Damage for 18s on Secondary Weapon», «+1 Arcane Revive».
+      const arcaneEffect = translateArcaneEffectText(core);
+      if (arcaneEffect) translated = arcaneEffect;
     }
     if (!translated) {
       // Riven attribute tags: «-Zoom», «+Multishot» и т. п.
@@ -17411,7 +17598,12 @@
       : document.querySelector(marketPanelSelector);
     if (!panel) return;
 
-    for (const input of panel.querySelectorAll('input[placeholder="Search"]')) input.setAttribute("placeholder", "Поиск");
+    // T37: плейсхолдеры поиска в панели рынка («Search», «Search items» и т. п.).
+    for (const input of panel.querySelectorAll("input[placeholder]")) {
+      const placeholder = input.getAttribute("placeholder");
+      const translatedPlaceholder = placeholder && translateString(placeholder);
+      if (translatedPlaceholder && translatedPlaceholder !== placeholder) input.setAttribute("placeholder", translatedPlaceholder);
+    }
     addMarketItemLabelTranslation(panel);
     addMarketSuggestionTranslation(panel);
     addMarketOrderTitleTranslations(panel);
@@ -17439,6 +17631,8 @@
       // My Orders row controls keep the original English labels so they fit the
       // fixed grid columns designed for them.
       if (panel.id === "MyOrdersTab" && node.parentElement?.closest('.marketVisibility, .marketComparison, .marketRowActions, .marketQuantity')) continue;
+      // My Contracts visibility toggle keeps the original Visible/Hide labels.
+      if (panel.id === "MyContractsTab" && node.parentElement?.closest('.marketVisibility')) continue;
       const translated = translateString(node.nodeValue);
       if (translated !== node.nodeValue) node.nodeValue = translated;
     }
@@ -17603,6 +17797,96 @@
     }
   }
 
+  const relicListedBadgeText = "Кря-кря";
+  const relicListedBadgeTitle = "Кря-кря — значит «Выставлено»: у вас есть активный лот на Warframe Market. В оригинальной версии AlecaFrame этот бейдж обрезан краем карточки («Listed» превращается в «sted») — это баг оригинала, здесь он исправлен.";
+
+  const relicListedBadgeClass = "ru-relic-listed-badge";
+
+  function styleRelicListedBadge(badge) {
+    const props = {
+      position: "absolute", top: "4px", left: "4px", right: "auto", bottom: "auto", "z-index": "9999",
+      display: "inline-flex", "align-items": "center", "justify-content": "center",
+      width: "auto", height: "auto", "max-width": "none", "max-height": "none", "min-width": "0", "min-height": "0",
+      "box-sizing": "border-box", margin: "0", padding: "1px 6px", overflow: "visible", "clip-path": "none",
+      "white-space": "nowrap", "text-overflow": "clip", "text-indent": "0", "line-height": "1.4",
+      "font-size": "10px", "font-weight": "600", "letter-spacing": "normal", "text-transform": "none",
+      color: "#ffffff", background: "rgba(16, 16, 22, 0.88)", border: "1px solid rgba(255, 255, 255, 0.35)",
+      "border-radius": "4px", opacity: "1", visibility: "visible", cursor: "help", "pointer-events": "auto",
+      transform: "none", translate: "none", scale: "none", rotate: "none",
+    };
+    for (const [k, v] of Object.entries(props)) badge.style.setProperty(k, v, "important");
+  }
+
+  // Бейдж «Listed» в оригинале абсолютно позиционирован от панели, а не от карточки, и обрезается.
+  // Свой бейдж вешаем прямо на карточку и задаём стили инлайном: каскад CSS приложения не мешает.
+  function applyRelicListedBadge(element) {
+    if (!(element instanceof Element) || !element.classList.contains("inventoryListed")) return false;
+    const card = element.closest(".relicPlannerCard");
+    if (!card) return false;
+    element.style.setProperty("display", "none", "important");
+    element.setAttribute("data-ru-relic-listed", "true");
+    if (getComputedStyle(card).position === "static") card.style.setProperty("position", "relative", "important");
+    let badge = card.querySelector(":scope > ." + relicListedBadgeClass);
+    if (!badge) {
+      badge = document.createElement("span");
+      badge.className = relicListedBadgeClass;
+      badge.textContent = relicListedBadgeText;
+      card.appendChild(badge);
+    }
+    styleRelicListedBadge(badge);
+    if (badge.getAttribute("title") !== relicListedBadgeTitle) badge.setAttribute("title", relicListedBadgeTitle);
+    return true;
+  }
+
+  function removeStaleRelicListedBadges(root) {
+    if (!(root instanceof Element)) return;
+    const cards = root.classList.contains("relicPlannerCard") ? [root] : Array.from(root.querySelectorAll(".relicPlannerCard"));
+    for (const card of cards) {
+      if (!card.querySelector(".inventoryListed")) card.querySelector(":scope > ." + relicListedBadgeClass)?.remove();
+    }
+  }
+
+  const weekdayInitialLetters = ["M", "T", "W", "T", "F", "S", "S"];
+  const weekdayInitialLettersRu = ["П", "В", "С", "Ч", "П", "С", "В"];
+
+  function translateWeekdayInitial(node) {
+    if (!node || node.nodeType !== Node.TEXT_NODE) return;
+    const letter = (node.nodeValue || "").trim();
+    if (!/^[MTWFS]$/.test(letter)) return;
+    let cell = node.parentElement;
+    for (let depth = 0; cell && depth < 3; depth++, cell = cell.parentElement) {
+      const row = cell.parentElement;
+      if (!row || row.children.length !== 7) continue;
+      const cells = Array.from(row.children);
+      const isWeekdayRow = cells.every((c, i) => {
+        const value = (c.textContent || "").trim();
+        return value === weekdayInitialLetters[i] || value === weekdayInitialLettersRu[i];
+      });
+      if (!isWeekdayRow) continue;
+      const index = cells.indexOf(cell);
+      if (index < 0) return;
+      const ru = weekdayInitialLettersRu[index];
+      if ((node.nodeValue || "").trim() !== ru) node.nodeValue = ru;
+      return;
+    }
+  }
+
+  // На Коралле (Перита) в данных приложения пришла «Defense», но в оригинале события нет — показываем «???».
+  function fixCoralDefenseMissionText(node) {
+    if (!node || node.nodeType !== Node.TEXT_NODE) return;
+    const text = (node.nodeValue || "").trim();
+    if (text !== "Defense" && text !== "Оборона") return;
+    let scope = node.parentElement;
+    for (let depth = 0; scope && depth < 2; depth++, scope = scope.parentElement) {
+      const scopeText = scope.textContent || "";
+      if (scopeText.length > 200 || scope.children.length > 3) return;
+      if (/Coral,\s*(?:Perita|Перита)|Коралл,\s*Перита/i.test(scopeText)) {
+        if ((node.nodeValue || "").trim() !== "???") node.nodeValue = "???";
+        return;
+      }
+    }
+  }
+
   function translateTree(root) {
     if (!root) return;
     const element = root.nodeType === Node.ELEMENT_NODE ? root : root.parentElement;
@@ -17615,11 +17899,17 @@
         translateMarketPanel(parent);
         return;
       }
+      if (parent.closest(".inventoryListed")) {
+        applyRelicListedBadge(parent.closest(".inventoryListed"));
+        return;
+      }
       if (isDisplayOnlyItemName(parent) || /^(SCRIPT|STYLE|NOSCRIPT|CODE|PRE|TEXTAREA)$/i.test(parent.tagName)) return;
       const translated = translateString(root.nodeValue);
       if (translated !== root.nodeValue) root.nodeValue = translated;
       translateRivenTraitNode(root);
       translateRivenChallengeNode(root);
+      translateWeekdayInitial(root);
+      fixCoralDefenseMissionText(root);
       return;
     }
     if (root.nodeType !== Node.ELEMENT_NODE && root.nodeType !== Node.DOCUMENT_NODE && root.nodeType !== Node.DOCUMENT_FRAGMENT_NODE) return;
@@ -17632,20 +17922,29 @@
       const nameElement = root.closest?.(displayOnlyItemNameSelector);
       if (nameElement) addDisplayOnlyItemTranslation(nameElement);
       translateElement(root);
+      applyRelicListedBadge(root);
+      removeStaleRelicListedBadges(root);
     }
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
     let node;
     while ((node = walker.nextNode())) {
       if (node.nodeType === Node.TEXT_NODE) {
         const parent = node.parentElement;
+        if (parent?.closest(".inventoryListed")) {
+          applyRelicListedBadge(parent.closest(".inventoryListed"));
+          continue;
+        }
         if (!parent || isMarketPanelElement(parent) || isDisplayOnlyItemName(parent) || /^(SCRIPT|STYLE|NOSCRIPT|CODE|PRE|TEXTAREA)$/i.test(parent.tagName)) continue;
         const translated = translateString(node.nodeValue);
         if (translated !== node.nodeValue) node.nodeValue = translated;
         shortenRelicRefinementHeader(parent);
         translateRivenTraitNode(node);
         translateRivenChallengeNode(node);
+        translateWeekdayInitial(node);
+        fixCoralDefenseMissionText(node);
       } else {
         translateElement(node);
+        applyRelicListedBadge(node);
       }
     }
     if (root.querySelectorAll) shortenRelicRefinementHeader(root);
@@ -17813,6 +18112,14 @@
     html[data-ru-resizing="true"] #inventoryWFMtabBUYSELL .wfmRightItemName[data-ru-market-item-label]::after,
     html[data-ru-resizing="true"] #inventoryWFMtabBUYSELL .wfmGuessesHolder span[data-ru-market-suggestion-label]::after {
       content: none !important;
+    }
+    /* Оригинальный span.inventoryListed в карточке реликвии привязан к панели и обрезается;
+       его скрываем, а бейдж «Кря-кря» рисуем отдельным узлом прямо в карточке (см. applyRelicListedBadge). */
+    .relicPlannerCard {
+      position: relative !important;
+    }
+    .relicPlannerCard .inventoryListed[data-ru-relic-listed="true"] {
+      display: none !important;
     }
   `;
   document.head.appendChild(displayOnlyStyle);
@@ -18010,6 +18317,10 @@
           continue;
         }
         pending.add(node);
+      }
+      if (mutation.removedNodes?.length && target instanceof Element) {
+        const card = target.closest(".relicPlannerCard");
+        if (card) pending.add(card);
       }
     }
     if (!scheduled && pending.size) {
