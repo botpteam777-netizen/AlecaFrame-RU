@@ -21,7 +21,7 @@ try {
     if ($source -ne $target) {
         New-Item -ItemType Directory -Path $target -Force | Out-Null
         foreach ($item in @("Install-AlecaFrame-RU.ps1", "Start-AlecaFrame-RU.ps1", "Uninstall-AlecaFrame-RU.ps1",
-                            "Start-AlecaFrame-RU.vbs", "Start-AlecaFrame-RU.cmd", "Uninstall-AlecaFrame-RU.cmd", "Установить.cmd")) {
+                            "Start-AlecaFrame-RU.vbs", "Start-AlecaFrame-RU.cmd", "Uninstall-AlecaFrame-RU.cmd", "Установить.cmd", "icon-ru.ico", "icon-uninstall.ico")) {
             $from = Join-Path $source $item
             if (Test-Path -LiteralPath $from) { Copy-Item -LiteralPath $from -Destination (Join-Path $target $item) -Force }
         }
@@ -40,12 +40,14 @@ try {
     $startShortcut.Arguments = '"' + (Join-Path $target "Start-AlecaFrame-RU.vbs") + '"'
     $startShortcut.WorkingDirectory = $target
     $startShortcut.Description = "Запуск AlecaFrame с русским интерфейсом"
+    $startShortcut.IconLocation = (Join-Path $target "icon-ru.ico") + ",0"
     $startShortcut.Save()
 
     $uninstallShortcut = $shell.CreateShortcut((Join-Path $desktop "Удалить AlecaFrame RU.lnk"))
     $uninstallShortcut.TargetPath = Join-Path $target "Uninstall-AlecaFrame-RU.cmd"
     $uninstallShortcut.WorkingDirectory = $target
     $uninstallShortcut.Description = "Удалить русификацию AlecaFrame"
+    $uninstallShortcut.IconLocation = (Join-Path $target "icon-uninstall.ico") + ",0"
     $uninstallShortcut.Save()
 
     $note = "Готово! Русификатор установлен в:`n$target`n`nНа рабочем столе появились ярлыки «AlecaFrame RU» (запуск) и «Удалить AlecaFrame RU» (полное удаление)."
